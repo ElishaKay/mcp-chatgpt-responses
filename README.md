@@ -16,6 +16,10 @@ This MCP server allows you to access OpenAI's ChatGPT API directly from Claude D
 - Uses OpenAI's Responses API for automatic conversation state management
 - Use your own OpenAI API key
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/billster45-mcp-chatgpt-responses).
+
 ## Setup Instructions
 
 ### Installing via Smithery
